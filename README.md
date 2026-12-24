@@ -17,7 +17,7 @@
 
 ## 프로젝트
 
-**[둥지 날아](https://github.com/HYKIM8282/dungjinara)**: 공공데이터와 후기로 공인중개사 정보를 확인하는 웹 서비스
+**[둥지날아](https://github.com/HYKIM8282/dungjinara)**: 공공데이터와 후기로 공인중개사 정보를 확인하는 웹 서비스
 
 ## 연락처
 
