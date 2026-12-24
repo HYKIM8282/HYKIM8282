@@ -1,0 +1,24 @@
+# 김희영 · Maya 키프레임 애니메이터
+
+영상·영화 애니메이션 실무 2년 7개월.
+부트캠프에서 백엔드를 배워 웹 서비스를 만들었고, 산업 XR 훈련 콘텐츠로 넓혀 가는 중입니다.
+
+## 데모릴
+
+[![데모릴 보기](https://vumbnail.com/1201694215_large.jpg)](https://vimeo.com/1201694215)
+
+[Vimeo에서 보기](https://vimeo.com/1201694215)
+
+## 할 수 있는 일
+
+- **실무:** Maya 키프레임 애니메이션(영상·영화), Unreal용 FBX 변환
+- **프로젝트 경험:** Django, FastAPI, PostgreSQL, Docker
+- **기초:** Unity, Unreal Engine, 모션캡처
+
+## 프로젝트
+
+**[둥지 날아](https://github.com/HYKIM8282/dungjinara)**: 공공데이터와 후기로 공인중개사 정보를 확인하는 웹 서비스
+
+## 연락처
+
+heeyoungs9210@gmail.com
