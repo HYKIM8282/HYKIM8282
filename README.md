@@ -13,9 +13,9 @@
 
 ## 할 수 있는 일
 
-- **실무:** Maya 키프레임 애니메이션(영상·영화), Unreal용 FBX 변환, 모션캡처 작업 경험
+- **실무:** Maya 키프레임 애니메이션(영상·영화), Unreal용 FBX 변환
 - **프로젝트 경험:** Django, FastAPI, PostgreSQL, Docker
-- **기초:** Unity, Unreal Engine, 모션캡처
+- **기초:** Unity, Unreal Engine, 모션캡처(회사에서 기초 작업 경험)
 
 ## 프로젝트
 
