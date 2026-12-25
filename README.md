@@ -25,4 +25,4 @@
 
 ## 연락처
 
-heeyoungs9210@gmail.com
+soarhigh1023@gmail.com
